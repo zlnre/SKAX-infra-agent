@@ -1,5 +1,8 @@
 # SK-AX-AI-Agent
 
+  <img width="1438" height="786" alt="스크린샷 2026-12-24 14 42 34" src="https://github.com/user-attachments/assets/61918243-52b7-4fb8-88b4-e333d75f12df" />
+<img width="720" height="393" alt="스크린샷 2026-12-24 14 42 24" src="https://github.com/user-attachments/assets/0125bd74-d8b1-4f18-9ff9-38a6f98063c1" />
+
 # Orbit GPU Studio 최종 보고서
 
 ## 1. 과제의 목적 및 필요성
